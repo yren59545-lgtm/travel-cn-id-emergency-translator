@@ -1,0 +1,450 @@
+[
+  {
+    "key": "medical-doctor",
+    "category": "Medical",
+    "zh": "我需要看医生。",
+    "id": "Saya perlu bertemu dokter.",
+    "pronunciationHint": "sa-ya per-lu ber-te-mu dok-ter",
+    "keywords": ["doctor", "medical", "医生", "dokter"]
+  },
+  {
+    "key": "medical-hospital",
+    "category": "Medical",
+    "zh": "请带我去医院。",
+    "id": "Tolong antar saya ke rumah sakit.",
+    "pronunciationHint": "to-long an-tar sa-ya ke ru-mah sa-kit",
+    "keywords": ["hospital", "medical", "医院", "rumah sakit"]
+  },
+  {
+    "key": "medical-pain",
+    "category": "Medical",
+    "zh": "我这里很痛。",
+    "id": "Bagian ini sangat sakit.",
+    "pronunciationHint": "ba-gi-an i-ni sa-ngat sa-kit",
+    "keywords": ["pain", "hurt", "疼痛", "sakit"]
+  },
+  {
+    "key": "medical-allergic-medicine",
+    "category": "Medical",
+    "zh": "我对这种药过敏。",
+    "id": "Saya alergi terhadap obat ini.",
+    "pronunciationHint": "sa-ya a-ler-gi ter-ha-dap o-bat i-ni",
+    "keywords": ["medicine", "allergy", "药", "过敏", "obat"]
+  },
+  {
+    "key": "medical-ambulance",
+    "category": "Medical",
+    "zh": "请叫救护车。",
+    "id": "Tolong panggil ambulans.",
+    "pronunciationHint": "to-long pang-gil am-bu-lans",
+    "keywords": ["ambulance", "emergency", "救护车", "ambulans"]
+  },
+  {
+    "key": "medical-breath",
+    "category": "Medical",
+    "zh": "我呼吸困难。",
+    "id": "Saya sulit bernapas.",
+    "pronunciationHint": "sa-ya su-lit ber-na-pas",
+    "keywords": ["breathing", "medical", "呼吸", "bernapas"]
+  },
+  {
+    "key": "medical-diabetes",
+    "category": "Medical",
+    "zh": "我有糖尿病。",
+    "id": "Saya menderita diabetes.",
+    "pronunciationHint": "sa-ya men-de-ri-ta di-a-be-tes",
+    "keywords": ["diabetes", "medical", "糖尿病"]
+  },
+  {
+    "key": "medical-insurance",
+    "category": "Medical",
+    "zh": "我有旅行保险。",
+    "id": "Saya punya asuransi perjalanan.",
+    "pronunciationHint": "sa-ya pu-nya a-su-ran-si per-ja-la-nan",
+    "keywords": ["insurance", "medical", "保险", "asuransi"]
+  },
+  {
+    "key": "help-police",
+    "category": "Police / help",
+    "zh": "请帮我报警。",
+    "id": "Tolong bantu saya menghubungi polisi.",
+    "pronunciationHint": "to-long ban-tu sa-ya meng-hu-bung-i po-li-si",
+    "keywords": ["police", "help", "报警", "polisi"]
+  },
+  {
+    "key": "help-danger",
+    "category": "Police / help",
+    "zh": "我现在有危险。",
+    "id": "Saya sedang dalam bahaya.",
+    "pronunciationHint": "sa-ya se-dang da-lam ba-ha-ya",
+    "keywords": ["danger", "help", "危险", "bahaya"]
+  },
+  {
+    "key": "help-lost-passport",
+    "category": "Police / help",
+    "zh": "我的护照丢了。",
+    "id": "Paspor saya hilang.",
+    "pronunciationHint": "pas-por sa-ya hi-lang",
+    "keywords": ["passport", "lost", "护照", "paspor"]
+  },
+  {
+    "key": "help-stolen-wallet",
+    "category": "Police / help",
+    "zh": "我的钱包被偷了。",
+    "id": "Dompet saya dicuri.",
+    "pronunciationHint": "dom-pet sa-ya di-cu-ri",
+    "keywords": ["wallet", "stolen", "钱包", "dompet"]
+  },
+  {
+    "key": "help-embassy",
+    "category": "Police / help",
+    "zh": "请联系中国大使馆。",
+    "id": "Tolong hubungi Kedutaan Besar Tiongkok.",
+    "pronunciationHint": "to-long hu-bung-i ke-du-ta-an be-sar ti-ong-kok",
+    "keywords": ["embassy", "consulate", "大使馆", "kedutaan"]
+  },
+  {
+    "key": "help-phone",
+    "category": "Police / help",
+    "zh": "我可以借用电话吗？",
+    "id": "Bolehkah saya meminjam telepon?",
+    "pronunciationHint": "bo-leh-kah sa-ya me-min-jam te-le-pon",
+    "keywords": ["phone", "call", "电话", "telepon"]
+  },
+  {
+    "key": "help-location",
+    "category": "Police / help",
+    "zh": "我不知道自己在哪里。",
+    "id": "Saya tidak tahu saya berada di mana.",
+    "pronunciationHint": "sa-ya ti-dak ta-hu sa-ya ber-a-da di ma-na",
+    "keywords": ["lost", "location", "迷路", "位置"]
+  },
+  {
+    "key": "help-write-address",
+    "category": "Police / help",
+    "zh": "请把地址写下来。",
+    "id": "Tolong tuliskan alamatnya.",
+    "pronunciationHint": "to-long tu-lis-kan a-la-mat-nya",
+    "keywords": ["address", "write", "地址", "alamat"]
+  },
+  {
+    "key": "transport-taxi",
+    "category": "Taxi / transport",
+    "zh": "请帮我叫出租车。",
+    "id": "Tolong panggilkan taksi untuk saya.",
+    "pronunciationHint": "to-long pang-gil-kan tak-si un-tuk sa-ya",
+    "keywords": ["taxi", "transport", "出租车", "taksi"]
+  },
+  {
+    "key": "transport-airport",
+    "category": "Taxi / transport",
+    "zh": "请带我去机场。",
+    "id": "Tolong antar saya ke bandara.",
+    "pronunciationHint": "to-long an-tar sa-ya ke ban-da-ra",
+    "keywords": ["airport", "transport", "机场", "bandara"]
+  },
+  {
+    "key": "transport-station",
+    "category": "Taxi / transport",
+    "zh": "最近的车站在哪里？",
+    "id": "Di mana stasiun terdekat?",
+    "pronunciationHint": "di ma-na sta-si-un ter-de-kat",
+    "keywords": ["station", "bus", "train", "车站", "stasiun"]
+  },
+  {
+    "key": "transport-meter",
+    "category": "Taxi / transport",
+    "zh": "请按计价器收费。",
+    "id": "Tolong gunakan argo.",
+    "pronunciationHint": "to-long gu-na-kan ar-go",
+    "keywords": ["meter", "taxi", "计价器", "argo"]
+  },
+  {
+    "key": "transport-stop",
+    "category": "Taxi / transport",
+    "zh": "请在这里停车。",
+    "id": "Tolong berhenti di sini.",
+    "pronunciationHint": "to-long ber-hen-ti di si-ni",
+    "keywords": ["stop", "taxi", "停车", "berhenti"]
+  },
+  {
+    "key": "transport-ticket",
+    "category": "Taxi / transport",
+    "zh": "我想买一张票。",
+    "id": "Saya ingin membeli satu tiket.",
+    "pronunciationHint": "sa-ya i-ngin mem-be-li sa-tu ti-ket",
+    "keywords": ["ticket", "transport", "票", "tiket"]
+  },
+  {
+    "key": "transport-delay",
+    "category": "Taxi / transport",
+    "zh": "这班车晚点了吗？",
+    "id": "Apakah kendaraan ini terlambat?",
+    "pronunciationHint": "a-pa-kah ken-da-ra-an i-ni ter-lam-bat",
+    "keywords": ["delay", "late", "晚点", "terlambat"]
+  },
+  {
+    "key": "transport-address",
+    "category": "Taxi / transport",
+    "zh": "这是我的目的地地址。",
+    "id": "Ini alamat tujuan saya.",
+    "pronunciationHint": "i-ni a-la-mat tu-ju-an sa-ya",
+    "keywords": ["destination", "address", "目的地", "alamat"]
+  },
+  {
+    "key": "hotel-checkin",
+    "category": "Hotel",
+    "zh": "我有预订。",
+    "id": "Saya punya reservasi.",
+    "pronunciationHint": "sa-ya pu-nya re-ser-va-si",
+    "keywords": ["reservation", "hotel", "预订", "reservasi"]
+  },
+  {
+    "key": "hotel-passport-copy",
+    "category": "Hotel",
+    "zh": "你需要我的护照复印件吗？",
+    "id": "Apakah Anda perlu salinan paspor saya?",
+    "pronunciationHint": "a-pa-kah an-da per-lu sa-li-nan pas-por sa-ya",
+    "keywords": ["passport", "hotel", "护照", "paspor"]
+  },
+  {
+    "key": "hotel-key",
+    "category": "Hotel",
+    "zh": "我的房卡不能用。",
+    "id": "Kartu kamar saya tidak berfungsi.",
+    "pronunciationHint": "kar-tu ka-mar sa-ya ti-dak ber-fung-si",
+    "keywords": ["room key", "hotel", "房卡", "kartu kamar"]
+  },
+  {
+    "key": "hotel-wifi",
+    "category": "Hotel",
+    "zh": "无线网络密码是多少？",
+    "id": "Apa kata sandi Wi-Fi?",
+    "pronunciationHint": "a-pa ka-ta san-di wai-fai",
+    "keywords": ["wifi", "password", "无线网络", "kata sandi"]
+  },
+  {
+    "key": "hotel-water",
+    "category": "Hotel",
+    "zh": "房间没有热水。",
+    "id": "Tidak ada air panas di kamar.",
+    "pronunciationHint": "ti-dak a-da a-ir pa-nas di ka-mar",
+    "keywords": ["hot water", "hotel", "热水", "air panas"]
+  },
+  {
+    "key": "hotel-noise",
+    "category": "Hotel",
+    "zh": "房间太吵了。",
+    "id": "Kamarnya terlalu berisik.",
+    "pronunciationHint": "ka-mar-nya ter-la-lu be-ri-sik",
+    "keywords": ["noise", "hotel", "吵", "berisik"]
+  },
+  {
+    "key": "hotel-checkout",
+    "category": "Hotel",
+    "zh": "我想办理退房。",
+    "id": "Saya ingin check-out.",
+    "pronunciationHint": "sa-ya i-ngin cek-aut",
+    "keywords": ["checkout", "hotel", "退房"]
+  },
+  {
+    "key": "hotel-safe",
+    "category": "Hotel",
+    "zh": "房间保险箱打不开。",
+    "id": "Brankas kamar tidak bisa dibuka.",
+    "pronunciationHint": "bran-kas ka-mar ti-dak bi-sa di-bu-ka",
+    "keywords": ["safe", "hotel", "保险箱", "brankas"]
+  },
+  {
+    "key": "allergy-peanut",
+    "category": "Food allergy",
+    "zh": "我对花生过敏。",
+    "id": "Saya alergi kacang tanah.",
+    "pronunciationHint": "sa-ya a-ler-gi ka-cang ta-nah",
+    "keywords": ["peanut", "allergy", "花生", "kacang"]
+  },
+  {
+    "key": "allergy-seafood",
+    "category": "Food allergy",
+    "zh": "我对海鲜过敏。",
+    "id": "Saya alergi makanan laut.",
+    "pronunciationHint": "sa-ya a-ler-gi ma-ka-nan la-ut",
+    "keywords": ["seafood", "allergy", "海鲜", "makanan laut"]
+  },
+  {
+    "key": "allergy-dairy",
+    "category": "Food allergy",
+    "zh": "我不能吃乳制品。",
+    "id": "Saya tidak bisa makan produk susu.",
+    "pronunciationHint": "sa-ya ti-dak bi-sa ma-kan pro-duk su-su",
+    "keywords": ["dairy", "milk", "乳制品", "susu"]
+  },
+  {
+    "key": "allergy-gluten",
+    "category": "Food allergy",
+    "zh": "我不能吃含麸质的食物。",
+    "id": "Saya tidak bisa makan makanan yang mengandung gluten.",
+    "pronunciationHint": "sa-ya ti-dak bi-sa ma-kan ma-ka-nan yang me-ngan-dung glu-ten",
+    "keywords": ["gluten", "allergy", "麸质"]
+  },
+  {
+    "key": "allergy-spicy",
+    "category": "Food allergy",
+    "zh": "请不要放辣椒。",
+    "id": "Tolong jangan pakai cabai.",
+    "pronunciationHint": "to-long ja-ngan pa-kai ca-bai",
+    "keywords": ["spicy", "chili", "辣椒", "cabai"]
+  },
+  {
+    "key": "allergy-ingredients",
+    "category": "Food allergy",
+    "zh": "这里面有什么配料？",
+    "id": "Apa saja bahan-bahannya?",
+    "pronunciationHint": "a-pa sa-ja ba-han ba-han-nya",
+    "keywords": ["ingredients", "food", "配料", "bahan"]
+  },
+  {
+    "key": "allergy-emergency",
+    "category": "Food allergy",
+    "zh": "我出现过敏反应了。",
+    "id": "Saya mengalami reaksi alergi.",
+    "pronunciationHint": "sa-ya me-nga-la-mi re-ak-si a-ler-gi",
+    "keywords": ["allergic reaction", "food", "过敏反应", "reaksi alergi"]
+  },
+  {
+    "key": "allergy-vegetarian",
+    "category": "Food allergy",
+    "zh": "我吃素。",
+    "id": "Saya vegetarian.",
+    "pronunciationHint": "sa-ya ve-ge-ta-ri-an",
+    "keywords": ["vegetarian", "food", "素食"]
+  },
+  {
+    "key": "payment-price",
+    "category": "Payment / price",
+    "zh": "这个多少钱？",
+    "id": "Berapa harga ini?",
+    "pronunciationHint": "be-ra-pa har-ga i-ni",
+    "keywords": ["price", "payment", "多少钱", "harga"]
+  },
+  {
+    "key": "payment-card",
+    "category": "Payment / price",
+    "zh": "可以刷卡吗？",
+    "id": "Bisa bayar dengan kartu?",
+    "pronunciationHint": "bi-sa ba-yar de-ngan kar-tu",
+    "keywords": ["card", "payment", "刷卡", "kartu"]
+  },
+  {
+    "key": "payment-cash",
+    "category": "Payment / price",
+    "zh": "我可以用现金支付吗？",
+    "id": "Bisa bayar tunai?",
+    "pronunciationHint": "bi-sa ba-yar tu-nai",
+    "keywords": ["cash", "payment", "现金", "tunai"]
+  },
+  {
+    "key": "payment-receipt",
+    "category": "Payment / price",
+    "zh": "请给我收据。",
+    "id": "Tolong berikan saya struk.",
+    "pronunciationHint": "to-long be-ri-kan sa-ya struk",
+    "keywords": ["receipt", "payment", "收据", "struk"]
+  },
+  {
+    "key": "payment-too-expensive",
+    "category": "Payment / price",
+    "zh": "太贵了。",
+    "id": "Terlalu mahal.",
+    "pronunciationHint": "ter-la-lu ma-hal",
+    "keywords": ["expensive", "price", "贵", "mahal"]
+  },
+  {
+    "key": "payment-wrong-charge",
+    "category": "Payment / price",
+    "zh": "这个金额不对。",
+    "id": "Jumlah ini tidak benar.",
+    "pronunciationHint": "jum-lah i-ni ti-dak be-nar",
+    "keywords": ["wrong charge", "payment", "金额", "jumlah"]
+  },
+  {
+    "key": "payment-atm",
+    "category": "Payment / price",
+    "zh": "附近有自动取款机吗？",
+    "id": "Apakah ada ATM di dekat sini?",
+    "pronunciationHint": "a-pa-kah a-da a-te-em di de-kat si-ni",
+    "keywords": ["atm", "cash", "取款机"]
+  },
+  {
+    "key": "payment-change",
+    "category": "Payment / price",
+    "zh": "请找零钱。",
+    "id": "Tolong berikan uang kembalian.",
+    "pronunciationHint": "to-long be-ri-kan u-ang kem-ba-li-an",
+    "keywords": ["change", "cash", "零钱", "kembalian"]
+  },
+  {
+    "key": "immigration-purpose",
+    "category": "Immigration",
+    "zh": "我是来旅游的。",
+    "id": "Saya datang untuk wisata.",
+    "pronunciationHint": "sa-ya da-tang un-tuk wi-sa-ta",
+    "keywords": ["tourism", "immigration", "旅游", "wisata"]
+  },
+  {
+    "key": "immigration-duration",
+    "category": "Immigration",
+    "zh": "我会停留七天。",
+    "id": "Saya akan tinggal selama tujuh hari.",
+    "pronunciationHint": "sa-ya a-kan ting-gal se-la-ma tu-juh ha-ri",
+    "keywords": ["duration", "immigration", "停留", "tinggal"]
+  },
+  {
+    "key": "immigration-hotel-address",
+    "category": "Immigration",
+    "zh": "这是我的酒店地址。",
+    "id": "Ini alamat hotel saya.",
+    "pronunciationHint": "i-ni a-la-mat ho-tel sa-ya",
+    "keywords": ["hotel address", "immigration", "酒店地址", "alamat"]
+  },
+  {
+    "key": "immigration-return-ticket",
+    "category": "Immigration",
+    "zh": "这是我的返程机票。",
+    "id": "Ini tiket pulang saya.",
+    "pronunciationHint": "i-ni ti-ket pu-lang sa-ya",
+    "keywords": ["return ticket", "immigration", "返程", "tiket pulang"]
+  },
+  {
+    "key": "immigration-visa",
+    "category": "Immigration",
+    "zh": "我需要办理落地签吗？",
+    "id": "Apakah saya perlu visa saat kedatangan?",
+    "pronunciationHint": "a-pa-kah sa-ya per-lu vi-sa saat ke-da-ta-ngan",
+    "keywords": ["visa", "immigration", "落地签"]
+  },
+  {
+    "key": "immigration-customs",
+    "category": "Immigration",
+    "zh": "我没有需要申报的物品。",
+    "id": "Saya tidak membawa barang untuk dilaporkan.",
+    "pronunciationHint": "sa-ya ti-dak mem-ba-wa ba-rang un-tuk di-la-por-kan",
+    "keywords": ["customs", "declare", "申报", "barang"]
+  },
+  {
+    "key": "immigration-form",
+    "category": "Immigration",
+    "zh": "请帮我填写这张表。",
+    "id": "Tolong bantu saya mengisi formulir ini.",
+    "pronunciationHint": "to-long ban-tu sa-ya meng-i-si for-mu-lir i-ni",
+    "keywords": ["form", "immigration", "表格", "formulir"]
+  },
+  {
+    "key": "immigration-baggage",
+    "category": "Immigration",
+    "zh": "我的行李还没有到。",
+    "id": "Bagasi saya belum tiba.",
+    "pronunciationHint": "ba-ga-si sa-ya be-lum ti-ba",
+    "keywords": ["baggage", "immigration", "行李", "bagasi"]
+  }
+]

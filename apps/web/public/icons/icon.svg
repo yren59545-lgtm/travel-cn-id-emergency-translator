@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">CN-ID SOS</title>
+  <rect width="512" height="512" rx="96" fill="#0f766e"/>
+  <path d="M116 152h280v208H116z" fill="#f7faf8"/>
+  <path d="M148 194h92v36h-92zm0 58h138v28H148zm0 46h112v28H148z" fill="#0f766e"/>
+  <path d="M300 194h64v36h-64zm-30 58h94v28h-94zm-18 46h112v28H252z" fill="#134e4a"/>
+  <path d="M244 124h24v264h-24z" fill="#f59e0b"/>
+</svg>

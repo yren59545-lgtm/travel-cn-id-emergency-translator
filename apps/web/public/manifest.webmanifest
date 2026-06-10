@@ -1,0 +1,19 @@
+{
+  "name": "Travel CN-ID Emergency Translator",
+  "short_name": "CN-ID SOS",
+  "description": "Offline emergency Chinese-Indonesian travel phrasebook.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f8f7",
+  "theme_color": "#0f766e",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
